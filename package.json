@@ -1,0 +1,25 @@
+{
+  "name": "r-t-gsap-portfolio",
+  "version": "1.0.0",
+  "description": "This project will be dedicated to frontend dev, namely:\r 1. React\r 2. Tailwind\r 3. GSAP\r 4. Template/Mockup Skills\r 5. Speed + Familiarity",
+  "homepage": "https://github.com/AwfullyCloudy/r-t-gsap-portfolio#readme",
+  "bugs": {
+    "url": "https://github.com/AwfullyCloudy/r-t-gsap-portfolio/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AwfullyCloudy/r-t-gsap-portfolio.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "tailwindcss": "^4.3.3",
+    "vite": "^8.1.5"
+  }
+}
