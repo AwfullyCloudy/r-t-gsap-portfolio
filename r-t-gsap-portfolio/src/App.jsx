@@ -1,13 +1,11 @@
-import { useState } from 'react'
-
-import reactLogo from './assets/react.svg'
-import Landing from "./pages/Landing"
+import { useState } from 'react';
+import Landing from "./pages/Landing/Landing";
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-      <Landing/>
+      <Landing />
     </>
   )
 }
