@@ -1,4 +1,4 @@
-This project will be dedicated to frontend dev, namely:
+This project will be dedicated to frontend development, namely:
 1. React
 2. Tailwind
 3. GSAP
