@@ -1,25 +1,29 @@
 {
   "name": "r-t-gsap-portfolio",
-  "version": "1.0.0",
-  "description": "This project will be dedicated to frontend dev, namely:\r 1. React\r 2. Tailwind\r 3. GSAP\r 4. Template/Mockup Skills\r 5. Speed + Familiarity",
-  "homepage": "https://github.com/AwfullyCloudy/r-t-gsap-portfolio#readme",
-  "bugs": {
-    "url": "https://github.com/AwfullyCloudy/r-t-gsap-portfolio/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/AwfullyCloudy/r-t-gsap-portfolio.git"
-  },
-  "license": "ISC",
-  "author": "",
-  "type": "commonjs",
-  "main": "index.js",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.3.3",
-    "tailwindcss": "^4.3.3",
-    "vite": "^8.1.5"
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "eslint": "^10.6.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.3",
+    "globals": "^17.7.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.1.1"
   }
 }
